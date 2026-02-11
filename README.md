@@ -134,6 +134,27 @@ VITE_USE_MOCK=true
 VITE_APP_TITLE=智慧养老院一体化运营管理平台
 ```
 
+### 编辑器
+建议使用vsCode编辑器
+安装插件：`ESLint (Publisher:Microsoft)` , `Prettier (Publisher:Rebecca Vest)`
+配置vsCode扩展，在settings.json文件中添加下面配置，然后检测扩展是否按照项目定制的规则生效（可能需要重启vsCode）
+```Json
+   "eslint.validate": [
+        "javascript",
+        "typescript"
+    ],
+    "prettier.configPath": ".prettierrc.js",
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true,
+        "editor.formatOnPaste": false
+    }
+```
+打开settings.json文件：mac：Cmd + Shift + P；win：Ctrl + Shift + P，输入settings.json
+
+
+
+
 ### 3. 开发环境运行
 
 ```bash
